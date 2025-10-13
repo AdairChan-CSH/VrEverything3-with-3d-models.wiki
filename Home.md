@@ -25,7 +25,7 @@ change tune-ing below tools for videos a little bit to functionable, move right 
 
 enjoy pain-free VR desktop without crashing to any StreamVR bugs!
 
-This program provide VR depth immersive and excitment automatically.
+This program provide VR depth immersive and excitement automatically.
 
 
 Author : Adair Chan
